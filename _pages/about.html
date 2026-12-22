@@ -17,8 +17,8 @@ redirect_from:
 <section id="research"><div class="bar"><h2>Selected research</h2><span>Three interactive demos</span></div>
 <article><a class="preview" href="/ray-memory/"><img src="/images/rays.jpg" alt="Indoor panorama seen through a camera pan"><span>01 &nbsp; / &nbsp; Video memory</span></a>
 <div><h3><a href="/ray-memory/">Ray-indexed memory</a></h3>
-<p>How much visual history can a model discard during a pan? I merged overlapping camera rays from five prior views. The smaller pool retained 3,290 of 8,100 records, with a mean PSNR drop of 0.11 dB under the reversed yaw convention.</p>
-<div class="actions"><a href="/ray-memory/">Compare predictions →</a><a href="https://github.com/bohan-shao/ray-memory">Code ↗</a></div></div></article>
+<p>How much visual history does a video model need during a camera pan? I tested five memory budgets on 13 panoramas with two noise seeds. Keeping 2,430 of 8,100 ray records (70% fewer) lowered mean PSNR by 0.071 dB. LPIPS rose by 0.0191, indicating a larger perceptual difference from the reference.</p>
+<div class="actions"><a href="/ray-memory/#budgets">Compare five budgets →</a><a href="https://github.com/bohan-shao/ray-memory">Code ↗</a></div></div></article>
 <article><a class="preview" href="/diamond-camera-lora/"><img src="/images/diamond.png" alt="Procedurally generated city skyline and DIAMOND prediction"><span>02 &nbsp; / &nbsp; Action conditioning</span></a>
 <div><h3><a href="/diamond-camera-lora/">Camera control with DIAMOND</a></h3>
 <p>Can a model retrace a camera move without losing the skyline? I fine-tuned a diffusion world model with LoRA. On 64 held-out synthetic cityscapes, frame-difference error fell 41.0% against a one-pixel shift baseline on pan-and-return sequences.</p>

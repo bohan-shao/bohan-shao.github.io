@@ -14,8 +14,9 @@ redirect_from:
 <h3>Harbin Institute of Technology <time>Aug 2022 – Jun 2026</time></h3><p>B.Eng. in Computer Science and Technology · GPA 3.6/4.0 · Outstanding Student Award</p>
 <h2>Research and selected projects</h2>
 <h3>Ray-indexed memory for video world models <time>Dec 2026</time></h3>
-<p>I implemented depth-free retrieval from five historical views for Echo-Memory. Across seven strategies, changing the yaw sign in a follow-up experiment raised estimated direction agreement from 10/182 to 146/182 clips. Merging overlapping rays reduced the record count by 59.4% at a mean PSNR cost of 0.11 dB during fixed-center pans.</p>
-<div class="refs"><a href="/ray-memory/">Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a></div>
+<p>I adapted RayMem’s ray merging for pretrained Echo-Memory, combining five views into one context frame without estimating depth. Across seven strategies, reversing the yaw sign in a follow-up test raised estimated direction agreement from 10/182 to 146/182 clips.</p>
+<p>With reversed yaw, I tested five budgets on fixed-center pans across 13 panoramas and two seeds. Sampling the merged pool reduced the record count by 70% relative to the full pool (8,100 to 2,430). Mean PSNR fell by 0.071 dB and LPIPS rose by 0.0191.</p>
+<div class="refs"><a href="/ray-memory/">Demo →</a><a href="/ray-memory/#budgets">Five budgets →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a></div>
 <h3>Action-conditioned video prediction with DIAMOND <time>Dec 2026</time></h3>
 <p>I trained 115,601 LoRA parameters on 512 procedural scenes. Across three runs on 64 held-out scenes, 12-frame pan-and-return predictions reduced frame-difference MAE by 41.0% versus a one-pixel shift and 21.4% versus repeating the last frame.</p>
 <div class="refs"><a href="/diamond-camera-lora/">Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a></div>
