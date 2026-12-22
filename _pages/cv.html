@@ -1,0 +1,35 @@
+---
+layout: research
+permalink: /cv/
+title: Curriculum vitae
+redirect_from:
+  - /resume
+---
+<div class="cv">
+<div class="bar"><h1>Bohan Shao</h1><button onclick="window.print()">Print / Save PDF</button></div>
+<p>Singapore · <a href="mailto:bhshao@outlook.com">bhshao@outlook.com</a> · <a href="https://github.com/bohan-shao">GitHub</a> · <a href="https://www.linkedin.com/in/bohan-shao">LinkedIn</a></p>
+<p>Research interests include interactive world models, video diffusion and 3D-aware generation.</p>
+<h2>Education</h2>
+<h3>Nanyang Technological University <time>Aug 2026 – Present</time></h3><p>M.Sc. in Artificial Intelligence · Singapore</p>
+<h3>Harbin Institute of Technology <time>Aug 2022 – Jun 2026</time></h3><p>B.Eng. in Computer Science and Technology · GPA 3.6/4.0 · Outstanding Student Award</p>
+<h2>Research and selected projects</h2>
+<h3>Ray-indexed memory for video world models <time>Dec 2026</time></h3>
+<p>I implemented depth-free retrieval from five historical views for Echo-Memory. Across seven strategies, changing the yaw sign in a follow-up experiment raised estimated direction agreement from 10/182 to 146/182 clips. Merging overlapping rays reduced the record count by 59.4% at a mean PSNR cost of 0.11 dB during fixed-center pans.</p>
+<div class="refs"><a href="/ray-memory/">Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a></div>
+<h3>Action-conditioned video prediction with DIAMOND <time>Dec 2026</time></h3>
+<p>I trained 115,601 LoRA parameters on 512 procedural scenes. Across three runs on 64 held-out scenes, 12-frame pan-and-return predictions reduced frame-difference MAE by 41.0% versus a one-pixel shift and 21.4% versus repeating the last frame.</p>
+<div class="refs"><a href="/diamond-camera-lora/">Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a></div>
+<h3>3D reconstruction from photos and video <time>Oct – Nov 2026</time></h3>
+<p>I implemented P3P, sparse bundle adjustment and multi-view depth fusion. P3P registered 140 of 145 near-planar video frames, matching OpenCV EPnP and improving on six-point DLT’s 67. Our NTU team registered 576 of 595 images across eight datasets.</p>
+<div class="refs"><a href="/sfm-from-scratch/">Demo →</a><a href="https://github.com/bohan-shao/sfm-from-scratch">GitHub ↗</a></div>
+<h3>RECALL · Undergraduate thesis <time>May 2026</time></h3>
+<p>I added cross-sample attention and task-specific gates to METER for multimodal forgery localization. The gates raised image localization mIoU from 83.35% to 84.95% on DGM⁴ compared with fixed averaging.</p>
+<h3>DiArt · National undergraduate innovation project <time>Jan – Oct 2024</time></h3>
+<p>I trained identity-specific LoRA adapters for portrait generation with FaceChain and animated the results using pretrained DynamiCrafter.</p>
+<h2>Experience</h2>
+<h3>DP Technology · AI Agent Development Intern <time>Sep 2025 – Jan 2026</time></h3>
+<p>I implemented multi-turn clarification in <a href="https://scimaster.bohrium.com/">SciMaster</a>, shortened the wait for initial paper search results and traced streaming disconnects to a heartbeat interval that exceeded the connection timeout.</p>
+<h2>Awards and certifications</h2>
+<p>CCF Certified Software Professional · 380/500, top 1% nationwide · Dec 2024<br>China Algorithm Capability Competition · National finalist and regional first prize · Dec 2024</p>
+<h2>Skills</h2>
+<p>Python, C++, PyTorch, NumPy, SciPy, OpenCV, Slurm, Git, Linux<br>Video diffusion, LoRA, autoregressive prediction, camera pose estimation, multi-view geometry<br>Mandarin (native) · English (professional working proficiency)</p></div>
