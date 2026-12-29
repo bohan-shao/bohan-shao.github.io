@@ -9,27 +9,31 @@ redirect_from:
 <section class="intro">
 <div><div class="eyebrow">Nanyang Technological University · Singapore</div>
 <h1>Bohan Shao <span lang="zh">邵渤涵</span></h1>
-<p class="lead">I study how video models follow camera movements and remember what they have seen.</p>
-<p>I’m a master’s student in artificial intelligence at <a href="https://www.ntu.edu.sg/">NTU</a>. My projects connect video diffusion, interactive world models and 3D geometry.</p>
-<div class="actions"><a href="/cv/">View CV →</a><a href="mailto:bhshao@outlook.com">bhshao@outlook.com</a></div></div>
+<p class="lead">I study how world models predict, remember, and navigate interactive environments.</p>
+<p>I’m a master’s student in artificial intelligence at <a href="https://www.ntu.edu.sg/">NTU</a>. I work on action-conditioned world models, video diffusion and spatial memory for interactive generation.</p>
+<div class="actions"><a href="/cv/">View CV →</a><a href="/files/Bohan_Shao_Research_CV.pdf">Download PDF ↓</a><a href="mailto:bhshao@outlook.com">bhshao@outlook.com</a></div></div>
 <img class="portrait" src="/images/profile.jpg" alt="Bohan Shao">
 </section>
 <section id="research"><div class="bar"><h2>Selected research</h2><span>Four interactive demos</span></div>
-<article><a class="preview" href="/ray-jepa/"><img src="/images/ray-jepa.svg" alt="Ray-JEPA reduced mean endpoint error relative to JEPath at 8, 16 and 32 steps, with the largest reduction at 32 steps."><span>01 &nbsp; / &nbsp; Navigation</span></a>
-<div><h3><a href="/ray-jepa/">Ray-JEPA</a></h3>
-<p>Do better forecasts help an agent navigate? I used ray-indexed memory to correct JEPath’s position predictions. With known poses, the model reduced 32-step endpoint error by 50.89% across 18 unseen maps. Navigation success changed little when the agent replanned every four steps.</p>
-<div class="actions"><a href="/ray-jepa/">Replay trajectories · Demo →</a><a href="https://github.com/bohan-shao/ray-jepa">GitHub ↗</a></div></div></article>
+<article><a class="preview" href="/ray-jepa/"><img src="/images/ray-jepa-route.svg" alt="Recorded obstacle trial on MAP090. The gated planner reaches the goal and JEPath passes it."><span>01 &nbsp; / &nbsp; Navigation</span></a>
+<div><h3><a href="/ray-jepa/">Ray-JEPA · Navigation forecasts</a></h3>
+<div class="eyebrow">PyTorch · JEPA · ViZDoom</div>
+<p>Do better forecasts help an agent navigate? I used ray-indexed memory to correct JEPath’s position predictions. With known poses, a three-seed ensemble reduced 32-step endpoint error by 50.89% across 18 unseen maps. Navigation success changed little when the agent replanned every four steps.</p>
+<div class="actions"><a href="/ray-jepa/">Interactive Demo →</a><a href="https://github.com/bohan-shao/ray-jepa">GitHub ↗</a></div></div></article>
 <article><a class="preview" href="/ray-memory/"><img src="/images/rays.jpg" alt="Indoor panorama seen through a camera pan"><span>02 &nbsp; / &nbsp; Video memory</span></a>
-<div><h3><a href="/ray-memory/">Ray-indexed memory</a></h3>
+<div><h3><a href="/ray-memory/">Ray Memory · Video generation</a></h3>
+<div class="eyebrow">Wan2.1 · Echo-Memory · PyTorch</div>
 <p>How much visual history does a video model need during a camera pan? I tested five memory budgets on 13 panoramas with two noise seeds. Keeping 2,430 of 8,100 ray records (70% fewer) lowered mean PSNR by 0.071 dB. LPIPS rose by 0.0191, indicating a larger perceptual difference from the reference.</p>
-<div class="actions"><a href="/ray-memory/#budgets">Compare five budgets →</a><a href="https://github.com/bohan-shao/ray-memory">Code ↗</a></div></div></article>
+<div class="actions"><a href="/ray-memory/#budgets">Interactive Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a></div></div></article>
 <article><a class="preview" href="/diamond-camera-lora/"><img src="/images/diamond.png" alt="Procedurally generated city skyline and DIAMOND prediction"><span>03 &nbsp; / &nbsp; Action conditioning</span></a>
-<div><h3><a href="/diamond-camera-lora/">Camera control with DIAMOND</a></h3>
-<p>Can a model retrace a camera move without losing the skyline? I fine-tuned a diffusion world model with LoRA. On 64 held-out synthetic cityscapes, frame-difference error fell 41.0% against a one-pixel shift baseline on pan-and-return sequences.</p>
-<div class="actions"><a href="/diamond-camera-lora/">Inspect rollouts →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">Code ↗</a></div></div></article>
+<div><h3><a href="/diamond-camera-lora/">DIAMOND · Camera control</a></h3>
+<div class="eyebrow">Diffusion · LoRA · PyTorch</div>
+<p>Can a model retrace a camera move without losing the skyline? I trained LoRA adapters on 512 synthetic cityscapes. In the primary run on 64 held-out scenes, pan-and-return frame-difference MAE fell from 0.04555 to 0.01701 versus the pretrained model. Across three runs, it was 41.0% lower than a one-pixel shift baseline.</p>
+<div class="actions"><a href="/diamond-camera-lora/">Interactive Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a></div></div></article>
 <article><a class="preview" href="/sfm-from-scratch/"><img src="/images/sfm.jpg" alt="3D point cloud with camera frustums around a fire hydrant"><span>04 &nbsp; / &nbsp; 3D geometry</span></a>
-<div><h3><a href="/sfm-from-scratch/">Structure from motion</a></h3>
+<div><h3><a href="/sfm-from-scratch/">SfM · 3D reconstruction</a></h3>
+<div class="eyebrow">P3P · OpenCV · Bundle adjustment</div>
 <p>In this NTU team project I implemented P3P, sparse bundle adjustment and multi-view depth fusion. With the same matches and thresholds, P3P registered 140 of 145 frames around two tables, compared with 67 for six-point DLT.</p>
-<div class="actions"><a href="/sfm-from-scratch/">Explore in 3D →</a><a href="https://github.com/bohan-shao/sfm-from-scratch">Code ↗</a></div></div></article>
+<div class="actions"><a href="/sfm-from-scratch/?scene=tables&amp;compare=p3p-dlt">Interactive Demo →</a><a href="https://github.com/bohan-shao/sfm-from-scratch">GitHub ↗</a></div></div></article>
 </section>
 <section class="past"><h2>Background</h2><p>I studied computer science at <a href="https://www.hit.edu.cn/">Harbin Institute of Technology</a>, where I worked on multimodal forgery detection with Professor Hongli Zhang. At DP Technology I built multi-turn clarification for <a href="https://scimaster.bohrium.com/">SciMaster</a>, a research assistant for scientists.</p></section>

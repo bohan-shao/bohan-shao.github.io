@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="Arial, sans-serif" font-size="24" fill="#181818">
+<title>MAP090 · Pair 3 · Recorded trajectory comparison</title>
+<defs><pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.8" fill="#d2d5d5"/></pattern></defs>
+<rect width="680" height="400" fill="#f5f6f6"/><rect width="680" height="400" fill="url(#dots)"/>
+<path d="M30 37h54" stroke="#2664ad" stroke-width="8"/><text x="98" y="45">JEPath</text>
+<path d="M223 37h54" stroke="#d36027" stroke-width="7" stroke-dasharray="10 5"/><text x="291" y="45">Ray-JEPA</text>
+<text x="520" y="45">MAP090</text>
+<g transform="translate(12 6) scale(.92)"><circle cx="472" cy="216" r="29.25" fill="#d7eee2" stroke="#137c66" stroke-width="3"/><text x="375" y="225">Goal</text>
+<polyline points="97,120 170,101 244,83 319,78 390,89 423,97 421,97 409,97 391,97 389,97 404,97 420,97 429,97 435,97 442,97 460,97 491,102 532,122 545,148 545,180 544,224 529,262 499,287 471,294 470,288 470,283 470,279 470,276 470,273 470,286 470,318 470,358 470,397" fill="none" stroke="#2664ad" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/><circle cx="470" cy="397" r="11" fill="#2664ad"/>
+<polyline points="97,120 170,101 244,83 319,78 390,89 423,97 421,97 409,97 391,97 369,97 346,97 321,97 296,97 290,97 305,97 334,97 370,97 411,97 451,97 484,102 505,129 506,156 486,173 470,183 470,187" fill="none" stroke="#d36027" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 9"/><circle cx="470" cy="187" r="11" fill="#d36027"/>
+<circle cx="97" cy="120" r="10"/><text x="68" y="164">Start</text></g></svg>
