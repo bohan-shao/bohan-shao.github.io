@@ -14,16 +14,20 @@ redirect_from:
 <div class="actions"><a href="/cv/">View CV →</a><a href="mailto:bhshao@outlook.com">bhshao@outlook.com</a></div></div>
 <img class="portrait" src="/images/profile.jpg" alt="Bohan Shao">
 </section>
-<section id="research"><div class="bar"><h2>Selected research</h2><span>Three interactive demos</span></div>
-<article><a class="preview" href="/ray-memory/"><img src="/images/rays.jpg" alt="Indoor panorama seen through a camera pan"><span>01 &nbsp; / &nbsp; Video memory</span></a>
+<section id="research"><div class="bar"><h2>Selected research</h2><span>Four interactive demos</span></div>
+<article><a class="preview" href="/ray-jepa/"><img src="/images/ray-jepa.svg" alt="Ray-JEPA reduced mean endpoint error relative to JEPath at 8, 16 and 32 steps, with the largest reduction at 32 steps."><span>01 &nbsp; / &nbsp; Navigation</span></a>
+<div><h3><a href="/ray-jepa/">Ray-JEPA</a></h3>
+<p>Do better forecasts help an agent navigate? I used ray-indexed memory to correct JEPath’s position predictions. With known poses, the model reduced 32-step endpoint error by 50.89% across 18 unseen maps. Navigation success changed little when the agent replanned every four steps.</p>
+<div class="actions"><a href="/ray-jepa/">Replay trajectories · Demo →</a><a href="https://github.com/bohan-shao/ray-jepa">GitHub ↗</a></div></div></article>
+<article><a class="preview" href="/ray-memory/"><img src="/images/rays.jpg" alt="Indoor panorama seen through a camera pan"><span>02 &nbsp; / &nbsp; Video memory</span></a>
 <div><h3><a href="/ray-memory/">Ray-indexed memory</a></h3>
 <p>How much visual history does a video model need during a camera pan? I tested five memory budgets on 13 panoramas with two noise seeds. Keeping 2,430 of 8,100 ray records (70% fewer) lowered mean PSNR by 0.071 dB. LPIPS rose by 0.0191, indicating a larger perceptual difference from the reference.</p>
 <div class="actions"><a href="/ray-memory/#budgets">Compare five budgets →</a><a href="https://github.com/bohan-shao/ray-memory">Code ↗</a></div></div></article>
-<article><a class="preview" href="/diamond-camera-lora/"><img src="/images/diamond.png" alt="Procedurally generated city skyline and DIAMOND prediction"><span>02 &nbsp; / &nbsp; Action conditioning</span></a>
+<article><a class="preview" href="/diamond-camera-lora/"><img src="/images/diamond.png" alt="Procedurally generated city skyline and DIAMOND prediction"><span>03 &nbsp; / &nbsp; Action conditioning</span></a>
 <div><h3><a href="/diamond-camera-lora/">Camera control with DIAMOND</a></h3>
 <p>Can a model retrace a camera move without losing the skyline? I fine-tuned a diffusion world model with LoRA. On 64 held-out synthetic cityscapes, frame-difference error fell 41.0% against a one-pixel shift baseline on pan-and-return sequences.</p>
 <div class="actions"><a href="/diamond-camera-lora/">Inspect rollouts →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">Code ↗</a></div></div></article>
-<article><a class="preview" href="/sfm-from-scratch/"><img src="/images/sfm.jpg" alt="3D point cloud with camera frustums around a fire hydrant"><span>03 &nbsp; / &nbsp; 3D geometry</span></a>
+<article><a class="preview" href="/sfm-from-scratch/"><img src="/images/sfm.jpg" alt="3D point cloud with camera frustums around a fire hydrant"><span>04 &nbsp; / &nbsp; 3D geometry</span></a>
 <div><h3><a href="/sfm-from-scratch/">Structure from motion</a></h3>
 <p>In this NTU team project I implemented P3P, sparse bundle adjustment and multi-view depth fusion. With the same matches and thresholds, P3P registered 140 of 145 frames around two tables, compared with 67 for six-point DLT.</p>
 <div class="actions"><a href="/sfm-from-scratch/">Explore in 3D →</a><a href="https://github.com/bohan-shao/sfm-from-scratch">Code ↗</a></div></div></article>

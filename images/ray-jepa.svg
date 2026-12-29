@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" font-family="Arial, sans-serif" font-size="24" fill="#181818">
+<title>Mean endpoint error in game units</title>
+<rect width="680" height="400" fill="#f4f5f5"/>
+<text x="26" y="45" font-size="26" font-weight="bold">Endpoint error ↓</text>
+<circle cx="354" cy="37" r="10" fill="#2664ad"/><text x="372" y="45">JEPath</text>
+<circle cx="506" cy="37" r="10" fill="#137c66"/><text x="524" y="45">Ray-JEPA</text>
+<text x="26" y="115">8 steps</text>
+<rect x="145" y="80" width="54.08" height="21" rx="4" fill="#2664ad"/><text x="211.08" y="99">69.33</text>
+<rect x="145" y="110" width="51.09" height="21" rx="4" fill="#137c66"/><text x="208.09" y="129">65.50</text>
+<text x="26" y="198">16 steps</text>
+<rect x="145" y="163" width="177.33" height="21" rx="4" fill="#2664ad"/><text x="334.33" y="182">227.34</text>
+<rect x="145" y="193" width="127.42" height="21" rx="4" fill="#137c66"/><text x="284.42" y="212">163.36</text>
+<text x="26" y="281">32 steps</text>
+<rect x="145" y="246" width="416.11" height="21" rx="4" fill="#2664ad"/><text x="573.11" y="265">533.47</text>
+<rect x="145" y="276" width="204.37" height="21" rx="4" fill="#137c66"/><text x="361.37" y="295">262.01</text>
+</svg>
