@@ -23,13 +23,13 @@ redirect_from:
 <article><a class="preview" href="/ray-memory/"><img src="/images/rays.jpg" alt="Indoor panorama seen through a camera pan"><span>02 &nbsp; / &nbsp; Video memory</span></a>
 <div><h3><a href="/ray-memory/">Ray Memory · Video generation</a></h3>
 <div class="eyebrow">Wan2.1 · Echo-Memory · PyTorch</div>
-<p>How much visual history does a video model need during a camera pan? I tested five memory budgets on 13 panoramas with two noise seeds. Keeping 2,430 of 8,100 ray records (70% fewer) lowered mean PSNR by 0.071 dB. LPIPS rose by 0.0191, indicating a larger perceptual difference from the reference.</p>
-<div class="actions"><a href="/ray-memory/#budgets">Interactive Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a></div></div></article>
-<article><a class="preview" href="/diamond-camera-lora/"><img src="/images/diamond.png" alt="Procedurally generated city skyline and DIAMOND prediction"><span>03 &nbsp; / &nbsp; Action conditioning</span></a>
-<div><h3><a href="/diamond-camera-lora/">DIAMOND · Camera control</a></h3>
-<div class="eyebrow">Diffusion · LoRA · PyTorch</div>
-<p>Can a model retrace a camera move without losing the skyline? I trained LoRA adapters on 512 synthetic cityscapes. In the primary run on 64 held-out scenes, pan-and-return frame-difference MAE fell from 0.04555 to 0.01701 versus the pretrained model. Across three runs, it was 41.0% lower than a one-pixel shift baseline.</p>
-<div class="actions"><a href="/diamond-camera-lora/">Interactive Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a></div></div></article>
+<p>How much time does a smaller memory pool save? Keeping 2,430 of 8,100 rays cut median retrieval time by 61.7% on an A40. Generating 17 frames still took about 6.4 seconds. Across 13 panoramas, mean PSNR fell by 0.071 dB.</p>
+<div class="actions"><a href="/ray-memory/#performance">Interactive Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a></div></div></article>
+<article><a class="preview" href="/diamond-camera-lora/game.html"><img src="/images/diamond.png" alt="Procedurally generated city skyline and DIAMOND prediction"><span>03 &nbsp; / &nbsp; Action conditioning</span></a>
+<div><h3><a href="/diamond-camera-lora/game.html">DIAMOND · Camera control</a></h3>
+<div class="eyebrow">ViZDoom · LoRA · PyTorch</div>
+<p>Can a video model follow a change of direction? On 16 unseen ViZDoom maps, game-trained LoRA reduced RGB error by 46.4% on reversals and 43.3% on continuous turns versus synthetic training. A simple calibrated shift still won on both paths.</p>
+<div class="actions"><a href="/diamond-camera-lora/game.html">Interactive Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a></div></div></article>
 <article><a class="preview" href="/sfm-from-scratch/"><img src="/images/sfm.jpg" alt="3D point cloud with camera frustums around a fire hydrant"><span>04 &nbsp; / &nbsp; 3D geometry</span></a>
 <div><h3><a href="/sfm-from-scratch/">SfM · 3D reconstruction</a></h3>
 <div class="eyebrow">P3P · OpenCV · Bundle adjustment</div>

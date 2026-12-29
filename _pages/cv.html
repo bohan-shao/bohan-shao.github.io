@@ -33,12 +33,12 @@ redirect_from:
 <h3>Ray Memory · Ray-indexed memory for video generation <time>Dec 2026</time></h3>
 <div class="eyebrow">Independent research · Wan2.1 · Echo-Memory · PyTorch</div>
 <p>I adapted RayMem’s ray merging for pretrained Echo-Memory, combining five views into one context frame without estimating depth. Across seven strategies, reversing the yaw sign in a follow-up test raised estimated direction agreement from 10/182 to 146/182 clips.</p>
-<p>With reversed yaw, I tested five budgets on fixed-center pans across 13 panoramas and two seeds. Sampling the merged pool reduced the record count by 70% relative to the full pool (8,100 to 2,430). Mean PSNR fell by 0.071 dB and LPIPS rose by 0.0191.</p>
-<div class="refs"><a href="/ray-memory/#budgets">Interactive Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a><a href="https://github.com/bohan-shao/ray-memory/blob/main/REPORT.md">Report ↗</a></div>
+<p>At 2,430 vs. 8,100 records, PSNR fell 0.071 dB and LPIPS rose 0.0191 across 13 panoramas and two seeds. In 25 A40 runs, median retrieval fell 61.7% (13.71 to 5.26 ms). Total time stayed near 6.4 s and peak allocation near 4.47 GiB.</p>
+<div class="refs"><a href="/ray-memory/#performance">Interactive Demo →</a><a href="https://github.com/bohan-shao/ray-memory">GitHub ↗</a><a href="https://github.com/bohan-shao/ray-memory/blob/main/REPORT.md">Report ↗</a></div>
 <h3>DIAMOND · Action-conditioned video prediction <time>Dec 2026</time></h3>
-<div class="eyebrow">Independent research · Diffusion · LoRA · PyTorch</div>
-<p>I fine-tuned 115,601 LoRA parameters on 512 synthetic scenes. On 64 held-out scenes, 12-frame pan-and-return frame-difference MAE fell from 0.04555 (pretrained) to 0.01701 (primary run). Across three runs, it was 41.0% below a one-pixel shift baseline and 21.4% below repeating the last frame.</p>
-<div class="refs"><a href="/diamond-camera-lora/">Interactive Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a><a href="https://github.com/bohan-shao/diamond-camera-lora/blob/main/REPORT.md">Report ↗</a></div>
+<div class="eyebrow">Independent research · ViZDoom · LoRA · PyTorch</div>
+<p>I trained 115,601 LoRA parameters on 512 ViZDoom clips. Across three runs and 16 unseen maps, 12-frame RGB MAE fell 46.4% on reversals and 43.3% on continuous turns versus a synthetic LoRA. Correct actions beat flipped commands, but a calibrated image shift beat both.</p>
+<div class="refs"><a href="/diamond-camera-lora/game.html">Interactive Demo →</a><a href="https://github.com/bohan-shao/diamond-camera-lora">GitHub ↗</a><a href="https://github.com/bohan-shao/diamond-camera-lora/blob/main/REPORT.md">Report ↗</a></div>
 <h3>SfM · 3D reconstruction from photos and video <time>Oct – Nov 2026</time></h3>
 <div class="eyebrow">NTU team project · P3P · OpenCV · Bundle adjustment</div>
 <p>I implemented P3P, sparse bundle adjustment and multi-view depth fusion. P3P registered 140 of 145 near-planar video frames, matching OpenCV EPnP and improving on six-point DLT’s 67. Our NTU team registered 576 of 595 images across eight datasets.</p>
